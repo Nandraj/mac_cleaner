@@ -1,0 +1,17 @@
+# SwiftPM / Xcode
+.build/
+.swiftpm/
+*.xcodeproj/xcuserdata/
+xcuserdata/
+DerivedData/
+
+# Built app bundle and release artifacts
+MacCleaner.app/
+*.dmg
+*.zip
+
+# macOS
+.DS_Store
+
+# CodeGraph index
+.codegraph/
